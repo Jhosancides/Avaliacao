@@ -1,0 +1,10 @@
+nome_produto = "Caderno"
+preco_unitario = 12.50
+quantidade_estoque = 30
+
+valor_total = preco_unitario * quantidade_estoque
+
+valor_total = round(valor_total, 2)
+
+mensagem = (f"Produto: {nome_produto} | Preço: R$ {preco_unitario:.2f} | Quantidade: {quantidade_estoque}  |  Total em estoque: R$ {valor_total:.2f}")
+print(mensagem)

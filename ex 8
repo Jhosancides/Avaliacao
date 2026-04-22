@@ -1,0 +1,51 @@
+alunos = []
+
+def listar():
+    if len(alunos) == 0:
+        print("Nenhum aluno cadastrado.")
+    else:
+        print("\n--Alunos cadastrados---")
+        for i, nome in enumerate(alunos, 1):
+            print(f'{i}. {nome}')
+
+def cadastrar():
+    nome = input("Digite o nome do aluno: ").strit()
+    if nome == "":
+        print("Nome invalido. Cadastro cancelado.")
+        return
+    alunos.append(nome)
+    print(f"Aluno '{nome}' cadastro com sucesso!")
+
+def remover():
+    nome = input("Digite o nemo do aluno a remover: ").strip()
+    if nome in alunos:
+        alunos.remove(nome)
+        print("Aluno '{nome}' removido com sucesso!")
+    else:
+        print(f"Aluno '{nome}' não encontrado na lista.")
+
+def exibir_menu():
+    print("\n=== MENU ===")
+    print("1 - Cadastrar aluno")
+    print("2 - Remover aluno")
+    print("3 - Listar alunos")
+    print("4 - Sair")
+    print("++====++")
+    
+while True:
+    exibir_menu()
+    opcao = input("Escolha uma opção(1-4): ").strip()
+    
+    if opcao =="1":
+        cadastrar()
+    elif opcao == "2":
+        remover()
+    if opcao =="3":
+        listar()
+    elif opcao == "4":
+        print("Encerrando o programa. Até a proxima!")
+        break
+    else:
+        print("Opção invalida. Digite um número de 1 a 4.")
+    
+    

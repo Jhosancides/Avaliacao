@@ -1,0 +1,11 @@
+presente = []
+
+for i in range(5):
+    item = input(f"Digite o nome do {i+1}º presente: ")
+    presente.append(item)
+    
+print("\nLista de presentes: ")
+for indice, presente in enumerate(presente, start=1):
+    print(f"{indice}. {presente}")
+
+print(f"\nForam cadastrados {len(presente)} itens.")

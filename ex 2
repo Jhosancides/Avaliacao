@@ -1,0 +1,8 @@
+celsius = float(input("Digite a temperatra em Celsius:"))
+
+fahrenheit = celsius * 1.8 + 32
+kelvin = celsius + 273.15
+
+print(f"\nTemperatura em Celsius: {celsius:.1f}°C")
+print(f"\nTemperatura em Fahrenheit: {fahrenheit:.1f}°F")
+print(f"\nTemperatura em Kelvin: {kelvin:.1f}°K")

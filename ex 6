@@ -1,0 +1,22 @@
+def classificar_idade(idade):
+    """Receba uma idade e retorna a classificação:
+    - Criança (0 a 12 anos)
+    - Adolescente (13 a 17 anos) 
+    - Adulto (18 a 59)
+    - Idoso (60+)"""
+    if idade < 0:
+        return "Idade invalida"
+    elif idade <= 12:
+        return "Criança"
+    elif idade <= 17:
+        return "Adolescente"
+    elif idade <= 59:
+        return "Adulto"
+    else:
+        return "Idoso"
+idade_teste = [8, 15, 35, 72]
+
+print("Testes da função classificar_idade:\n")
+for idade in idade_teste:
+    classificacao = classificar_idade(idade)
+    print(f"Idade {idade}: {classificacao}")

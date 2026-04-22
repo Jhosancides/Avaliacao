@@ -1,0 +1,9 @@
+SENHA_CORRETA = "0000"
+
+while True:
+    tentativa = input("Digite a senha: ")
+    if tentativa == SENHA_CORRETA:
+        print("Acesso Liberado!!!")
+        break
+    else:
+        print("Senha incorreta, tente novamente.")

@@ -1,0 +1,24 @@
+def aplicar_desconto(preco, percentuar):
+    """Calcula o valor final de  um produto após aplicar um desconto percentual.
+    Parâmetros:
+    - preco: valor original do produto
+    - percentual: percentual de desconto (ex: 10 para 10%)
+    Retorna:
+    - valor final com desconto aplicado """
+    
+    desconto = preco * (percentual / 100)
+    valor_final = preco - desconto
+    return valor_final
+    
+testes = [
+        (100.00, 10),
+        (50.00, 25),
+        (350.00, 15)
+]
+
+print("Resultados dos Testes:\n")
+for preco, percentual in testes:
+    valor_final = aplicar_desconto(preco, percentual)
+    print(f"Preço original: R$ {preco: .2f}")
+    print(f"Desconto: {percentual}%")
+    print(f"Valor Final: R$ {valor_final: .2f}\n")
